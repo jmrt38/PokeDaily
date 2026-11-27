@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image: url("./images/pokedaily-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+h1, h2, h3 {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 700;
+}
+
+header {
+    display: flex;
+    padding-top: 1rem;
+    justify-content: space-between;
+    position: relative;
+}
+
+.menu {
+    position: relative;
+    display: flex;
+    list-style: none;
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: end;
+    align-items: center;
+    text-align: center;
+}
+
+.liens-menu {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+}
+
+#logo {
+    width: 10rem;
+    height: auto;
+}
+
+#image-accueil {
+    width: 1.5rem;
+    height: auto;
+}
+
+#image-pokedex-nav {
+    width: 1.5rem;
+    height: auto;
+}
+
+#image-coupe {
+    width: 1.5rem;
+    height: auto;
+}
+
+/* Bouton burger */
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.burger span {
+  width: 28px;
+  height: 3px;
+  background-color: white;
+  border-radius: 5px;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: auto;
+    background-color: #101D3A;
+    gap: 2rem;
+}
+
+.separateur {
+    width: 2px;
+    height: 2rem;
+    background-color: white;
+}
+
+/* Menu mobile */
+@media screen and (max-width: 768px) {
+  .burger {
+    display: flex;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #101d3a;
+  }
+
+  .navigation.active {
+    display: block;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 25px;
+  }
+}
